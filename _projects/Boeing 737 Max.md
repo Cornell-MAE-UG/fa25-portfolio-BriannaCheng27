@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Engineering Ethics: Boeing 737 Max
+title: Engineering Ethics Boeing 737 Max
 description: Ethics Paper
 technologies: 
 image: /assets/images/boeing.jpg

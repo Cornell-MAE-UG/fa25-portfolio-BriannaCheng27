@@ -1,9 +1,9 @@
 ---
 layout: project
-title: Fluid Mechanics Dissection 
-description: Fluid mechanical analysis of an accordion
-technologies: [Fusion 360]
-image: /assets/images/accordion_dissection.png
+title: Boeing 737 Max
+description: Engineering Ethics 
+technologies: N/a
+image: /assets/images/boeing.jpg
 ---
 
 
@@ -13,5 +13,4 @@ This case also made me think about how different stakeholders influence engineer
 Ideally, Boeing should have delayed certification until the concerns surrounding MCAS were properly addressed. However, I also recognize that speaking up against a company's decisions is easier said than done. Individual engineers may have feared losing their jobs, lacked access to information, or felt that their concerns would not make a difference. These constraints do not eliminate their ethical responsibilities, but they help explain why making the right decision can be difficult in a professional setting.
 To prevent similar situations, I think engineers should develop the habit of documenting and communicating safety concerns throughout the design process. Companies should also provide employees with a way to raise concerns without putting their careers at risk and give safety teams the authority to challenge management decisions. Beyond the company itself, greater independent regulatory oversight could help prevent business interests from interfering with safety evaluations. My biggest takeaway from this case is that being an ethical engineer requires more than having good intentions. It also requires recognizing when decisions may put others at risk and working within an environment that allows engineers to act on those concerns. 
 
-<a href="{{ "https://www.youtube.com/watch?v=wE-DwqAnE0c&t=10s" | relative_url }}">Fluid Dissection Video</a> 
 

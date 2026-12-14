@@ -29,7 +29,7 @@ Here is the CAD of our blade:
 
 <img src="{{ '/assets/images/BladeTop.png' | relative_url }}"
      alt="Wind turbine blade"
-     style="width: 400px; max-width: 100%; height: auto;">
+     style="width: 70px; max-width: 100%; height: auto;">
 
 Testing Summary:
 

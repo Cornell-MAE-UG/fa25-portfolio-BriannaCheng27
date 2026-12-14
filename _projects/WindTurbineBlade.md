@@ -31,6 +31,14 @@ Here is the CAD of our blade:
      alt="Wind turbine blade"
      style="width: 700px; max-width: 100%; height: auto;">
 
+<img src="{{ '/assets/images/Bladefront.png' | relative_url }}"
+     alt="Wind turbine blade"
+     style="width: 600px; max-width: 100%; height: auto;">
+
+<img src="{{ '/assets/images/BladeRadius.png' | relative_url }}"
+     alt="Wind turbine blade"
+     style="width: 600px; max-width: 100%; height: auto;">
+
 Testing Summary:
 
 To test our design, we mounted the blades in a wind tunnel and ran them at several different wind speeds. We gradually increased the brake load to change the rotational speed and recorded the torque and RPM at each setting. We then used these measurements to calculate power, tip speed ratio (TSR), power coefficient (Cp), and torque coefficient (Cq). At our design wind speed of 4.8 m/s, our blade reached a maximum power of approximately 0.3 W at 1,640 RPM, which was close to our target of 1,500 RPM. However, it produced about 30% less peak power than the baseline Blade 7. When we compared the normalized power and torque coefficients, our blade performed better at its peak in the plotted comparisons, even though it generated less total power.One of the biggest things we learned from testing was that our original twist calculations did not account for the hub radius correctly. Because of this, the inner 31% of our blade had a negative angle of attack, which may have reduced the amount of useful torque it produced. We also found that our BEM model predicted much higher power than we actually measured, showing how important it is to check modeling assumptions against experimental results.

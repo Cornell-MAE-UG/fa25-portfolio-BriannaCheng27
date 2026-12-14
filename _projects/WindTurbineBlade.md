@@ -18,9 +18,9 @@ We designed a three blade rotor using the NACA 4412 airfoil, with a target wind 
 
 Our blade (white) vs baseline blade (grey)
 
-<img src="{{ '/assets/images/windblade.jpg' | relative_url }}"
-     alt="Wind turbine blade"
-     style="width: 300px; max-width: 100%; height: auto; transform: rotate(90deg);">
+    <img src="{{ '/assets/images/windblade.jpg' | relative_url }}"
+        alt="Wind turbine blade"
+        style="width: 300px; max-width: 100%; height: auto; transform: rotate(90deg);">
 
 Design Process: 
 We started by looking at the factors that affect the lift and drag forces acting on a wind turbine blade. Our group decided to use the same NACA 4412 airfoil as the baseline blade so we could focus on improving the blade geometry rather than changing the airfoil itself.
@@ -35,7 +35,7 @@ Here is the CAD of our blade:
 
 <img src="{{ '/assets/images/BladeTop.png' | relative_url }}"
      alt="Wind turbine blade"
-     style="width: 300px; max-width: 100%; height: auto;">
+     style="width: 500px; max-width: 100%; height: auto;">
 
 Testing Summary:
 To test our design, we mounted the blades in a wind tunnel and ran them at several different wind speeds. We gradually increased the brake load to change the rotational speed and recorded the torque and RPM at each setting. We then used these measurements to calculate power, tip speed ratio (TSR), power coefficient (Cp), and torque coefficient (Cq).

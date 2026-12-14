@@ -3,7 +3,7 @@ layout: project
 title: Wind Turbine Blade Design Project
 description: Design Project
 technologies: Pythong and Fusion 360
-image: /assets/images/windblade.jpg
+image: /assets/images/FullBlade.png
 ---
 
 
@@ -17,6 +17,10 @@ For this open ended design project, my team and I designed, manufactured, and te
 We designed a three blade rotor using the NACA 4412 airfoil, with a target wind speed of 4.8 m/s and rotational speed of 1,500 RPM. Throughout the project, we used aerodynamic calculations, CAD modeling, and experimental testing to see how our design choices affected the blade's performance.
 
 Our blade (white) vs baseline blade (grey)
+
+<img src="{{ '/assets/images/windblade.jpg' | relative_url }}"
+     alt="Wind turbine blade"
+     style="width: 300px; max-width: 100%; height: auto;">
 
 ![Two wind turbine blades side by side: our blade (white) vs baseline blade (grey) ]({{ '/assets/images/windblade.jpg' | relative_url }})
 .project-image {

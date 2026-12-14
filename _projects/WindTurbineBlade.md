@@ -33,11 +33,11 @@ Here is the CAD of our blade:
 
 <img src="{{ '/assets/images/Bladefront.png' | relative_url }}"
      alt="Wind turbine blade"
-     style="width: 400px; max-width: 100%; height: auto;">
+     style="width: 200px; max-width: 100%; height: auto;">
 
 <img src="{{ '/assets/images/BladeRadius.png' | relative_url }}"
      alt="Wind turbine blade"
-     style="width: 400px; max-width: 100%; height: auto;">
+     style="width: 200px; max-width: 100%; height: auto;">
 
 Testing Summary:
 

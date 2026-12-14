@@ -59,4 +59,4 @@ My Contribution:
 I helped with the blade design and testing process. After testing I worked on understanding how the blade's geometry affected its aerodynamic performance and helped compare our experimental results with those of the baseline blade. I also helped identify possible reasons why our blade performed differently than expected, including the twist distribution and differences between our predicted and actual results. Through this project, I gained more experience with aerodynamic modeling, interpreting experimental data, and using test results to evaluate engineering design decisions.
 
 
-Click <a href="{{ "/assets/BladeReport.pdf" | relative_url }}">here</a> for my final project write-up.
+Click <a href="{{ "/assets/FinalBladeReport.pdf" | relative_url }}">here</a> for my final project write-up.

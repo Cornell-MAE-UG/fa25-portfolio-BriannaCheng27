@@ -18,7 +18,13 @@ We designed a three blade rotor using the NACA 4412 airfoil, with a target wind 
 
 Our blade (white) vs baseline blade (grey)
 
-![Wind turbine blades]({{ '/assets/images/windblade.jpg' | relative_url }})
+![Two wind turbine blades side by side: our blade (white) vs baseline blade (grey) ]({{ '/assets/images/windblade.jpg' | relative_url }})
+.project-image {
+  float: left;
+  margin: 20px 25px 25px 0;
+  max-width: 150px;
+  vertical-align: top;
+}
 
 Design Process: 
 We started by looking at the factors that affect the lift and drag forces acting on a wind turbine blade. Our group decided to use the same NACA 4412 airfoil as the baseline blade so we could focus on improving the blade geometry rather than changing the airfoil itself.
